@@ -1,3 +1,2 @@
 # daftar lisensi DASAR Lunanima (dibuat otomatis, jangan diedit manual)
 TEST v15 | ef6a13cb68a4642ff3f80c71c803e2867500c5225f5c357c55d539eba99f2ab7 | blokir
-Tes Rae | 6f816d92e2834274cbf352099b44e17bbf8ffd5540c456463def0d6689992f70 | aktif
