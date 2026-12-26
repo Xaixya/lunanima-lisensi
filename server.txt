@@ -1,2 +1,3 @@
 # URL server aktivasi Cloudflare (dari server/CARA_DEPLOY.md). Kosong = tanpa pembatasan 1-sesi.
 # Isi 1 baris, contoh: https://lunanima-lisensi.namamu.workers.dev/
+https://lunanima-lisensi.fumiyaa732.workers.dev

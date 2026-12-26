@@ -1,1 +1,2 @@
 # daftar lisensi DASAR Lunanima (dibuat otomatis, jangan diedit manual)
+#SERVER https://lunanima-lisensi.fumiyaa732.workers.dev
