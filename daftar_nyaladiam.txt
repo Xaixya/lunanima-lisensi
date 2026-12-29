@@ -1,1 +1,2 @@
 # daftar lisensi Nyala Diam Studio (dibuat otomatis, jangan diedit manual)
+P0001 | 50f2ce75c94dced2548549b9ce6757b556c71289eed49ac58449e2869d1b04e5 | aktif
