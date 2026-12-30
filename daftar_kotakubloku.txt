@@ -1,1 +1,2 @@
 # daftar lisensi KotakuBloku (dibuat otomatis, jangan diedit manual)
+P0001 | 8430b1029d9abeeeea3b3ab0d6bb61710ac32a79e0c508a9436e39e5b1537e5f | aktif
