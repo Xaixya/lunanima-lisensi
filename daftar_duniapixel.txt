@@ -1,2 +1,3 @@
 # Daftar lisensi aktif DuniaPixel. Dibuat otomatis, jangan diedit manual.
 Pembeli 001 | 3216ecf28275f5db336a3fffecac2ef8c9fde6a589e27a1413c64fed21b39cfc | aktif
+Pembeli 002 | 1f02464ff2cd1c54d876c42316c0d087901ba93b2034a2ece83da5c4606af6d1 | aktif
